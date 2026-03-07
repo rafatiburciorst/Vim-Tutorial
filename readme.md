@@ -12,7 +12,7 @@
 | **Insert** | `i`, `a`, `o` | Digitar texto |
 | **Visual** | `v`, `V`, `Ctrl+v` | Selecionar texto |
 | **Command** | `:` | Salvar, sair, buscar, substituir |
-| **Delete Word** | diw | Deleta a palavra inteira |
+| **Delete Word** | `diw` | Deleta a palavra inteira |
 ---
 
 ## 2. Entrando no Modo de Inserção
